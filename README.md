@@ -13,10 +13,10 @@
 ## About Me
 
 Batam, Indonesia<br>
-Learning style : Deep fundamentals over quick tutorials<br />
-Current phase : Building the foundation — properly<br />
-Username origin : Audi Quattro S1 — Group B Rally legend<br />
-Goal : Understand why things work, not just make them work<br />
+Learning style : Fundamentals over quick tutorials (up until survival instincts kicked in)<br />
+Current phase : Building the foundation<br />
+Username origin : 1984 Audi Quattro S1<br />
+Goal : Understand why things work<br />
 
 
 > *"Slow is smooth, smooth is fast."*
@@ -48,7 +48,7 @@ Goal : Understand why things work, not just make them work<br />
 
 ## Fun Facts
 
-- My username is a tribute to the **Audi Quattro S1**
+- My username is a reference to the **Audi Quattro S1**
 - I'd rather spend a week on fundamentals than finish a *"Master X in Y Hours"* course
 - I go slow and (hopefully) I actually understand what I'm doing
 - I use AI as a *thinking partner*, not a code dispenser (up until it is outside of my scope that is)
