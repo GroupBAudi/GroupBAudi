@@ -52,8 +52,15 @@ Goal : Understand why things work, not just make them work<br />
 - I'd rather spend a week on fundamentals than finish a *"Master X in Y Hours"* course
 - I go slow and (hopefully) I actually understand what I'm doing
 - I use AI as a *thinking partner*, not a code dispenser (up until it is outside of my scope that is)
-- I can't do front-end. If you put me in a room with 3 yo 
+- I can't do front-end. If you put me in a room with 3 yo with a canvas and brush I will most likely leave the canvas blank. If you look at my repo and see anything outside of basic CSS, 99% it's AI generated
+- The above banner was also AI generated. I don't know how that could happen, I simply said I like sim rally
 
 ---
+
+<h4 align="center">Footer</h4>
+
+<div align="center">
+<img src="assets/car-bounce.gif" width="320" alt="easter egg" />
+</div>
 
 </div>
