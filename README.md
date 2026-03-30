@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=D4AF37&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Nick+%F0%9F%91%8B;Fundamentals+first%2C+always.;Slow+is+smooth.+Smooth+is+fast." alt="Typing SVG" />
+<img src="https://upload.wikimedia.org/wikipedia/en/2/27/Bliss_%28Windows_XP%29.png" width="100%" height="400px" alt="Windows XP Bliss" />
 
 <br/>
-
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="380" alt="coding gif"/>
-
-</div>
 
 ---
 
@@ -46,18 +42,25 @@ Goal : Understand why things work<br />
 
 ---
 
+## Connect with Me
+
+<a href="https://www.linkedin.com/in/nick-candra-213215384" target="blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+---
+
 ## Fun Facts
 
-- My username is a reference to the **Audi Quattro S1**
-- I'd rather spend a week on fundamentals than finish a *"Master X in Y Hours"* course
-- I go slow and (hopefully) I actually understand what I'm doing
-- I use AI as a *thinking partner*, not a code dispenser (up until it is outside of my scope that is)
-- I can't do front-end. If you put me in a room with 3 yo with a canvas and brush I will most likely leave the canvas blank. If you look at my repo and see anything outside of basic CSS, 99% it's AI generated
+- My username is a tribute to the legendary **1984 Audi Quattro S1**.
+- I use AI as a *thinking partner* to bounce ideas, not as a blind code dispenser.
+- Frontend isn't my natural habitat. If you see clean UI/CSS in my repos, there's a 99% chance AI helped with the "painting" while I handled the logic.
+- I prioritize deep understanding over high-frequency commits.
 - The above banner was also AI generated. I don't know how that could happen, I simply said I like sim rally
 
 ---
 
-<h4 align="center">Footer</h4>
+<h4 align="center">Easter Egg</h4>
 
 <div align="center">
 <img src="assets/car-bounce.gif" width="320" alt="easter egg" />
